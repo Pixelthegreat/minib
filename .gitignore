@@ -1,0 +1,11 @@
+# Build files #
+/bin
+/examples/colors
+/examples/fizzbuzz
+/test
+
+# Miscellaneous #
+/notes
+/old
+**.swp
+/test.b
